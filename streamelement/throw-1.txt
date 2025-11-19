@@ -1,1 +1,1 @@
-nội dung cho custom api nè $(random 1-15)
+$(sender) đã tiến hành gõ bonk bonk vào $(touser) $(random.pick 'nhưng thất bại!' '$(random 1-50) lần!!!
